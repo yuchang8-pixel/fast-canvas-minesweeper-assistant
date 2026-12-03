@@ -18,7 +18,7 @@ flowchart LR
 
 The site adapter matches 25×25 tiles against hidden, flag, and 0–8 number templates obtained from
 the site's drawing assets. A discriminating-pixel tree narrows the candidate template; a full-pixel
-check then rejects mismatches. This is template matching, not a learned vision model.
+check then rejects mismatches.
 
 During fast autoplay, previously opened number cells can reuse their recognized value. Manual input,
 board-size changes, new runs, and mode changes invalidate the relevant cache. Canvas image reads
