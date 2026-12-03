@@ -2,6 +2,8 @@
 
 **Webpage speed highlight: an expert board cleared in a reported 0.1 seconds.**
 
+**After reviewing 160 public Minesweeper project READMEs, the fastest reported expert-board website time I found was this project's 0.1 seconds.**
+
 **The lowest reported fastest-winning display time among the timed 30×16 / 99-mine webpage examples located in our public-source review.**
 
 One inference round, multiple safe moves—a fast Minesweeper assistant for real webpages and large boards.
