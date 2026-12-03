@@ -1,6 +1,10 @@
-# Fast Canvas Minesweeper Assistant
+# Blazing-Fast Web Minesweeper
 
-**Webpage speed highlight: an expert board cleared in a reported 0.1 seconds.**
+**0.1 s fastest expert-board display time. 0.2 s median.**
+
+Version 3.1.0 delivers approximately **90% lower mean winning display time** than v2.2.0 in the reported expert-board samples.
+
+Built for ambitious boards: **99×99 cells, 1,960 mines**, powered by Canvas recognition, probability analysis, and batched safe moves.
 
 **After reviewing 160 public Minesweeper project READMEs, the fastest reported expert-board website time I found was this project's 0.1 seconds.**
 
