@@ -1,0 +1,5 @@
+# Preserve the exact original bytes used by the integrity checks.
+/src/*.user.js -text
+/baselines/*.user.js -text
+*.mp4 binary
+*.jpg binary
