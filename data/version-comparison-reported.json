@@ -1,0 +1,138 @@
+{
+  "board": {
+    "columns": 30,
+    "rows": 16,
+    "mines": 99
+  },
+  "source": "User-reported website display readings, grouped by outcome; not high-resolution elapsed measurements",
+  "chronological_order_known": false,
+  "paired_boards": false,
+  "reported_conditions": {
+    "same_computer": true,
+    "browser": "Microsoft Edge",
+    "target_seconds": 0,
+    "probability_guessing": true,
+    "auto_flag": false,
+    "live_hints": null,
+    "fast_mode_for_3_1_0": true
+  },
+  "live_hint_evidence_note": "Live hints are unconfirmed: initially reported off in both versions, but the 3.1.0 expert recording shows on; user cannot recall. This is not a strictly matched-settings comparison.",
+  "source_hashes": {
+    "2.2.0": "43136f4c0b98137f38e0ee1d370cdc5df359a1e1820ffec0bc369de78975091c",
+    "3.1.0": "5a1f6e11efa10ea47dab0accc649c02dac803f9918eb8138ab20d4dc3737423a"
+  },
+  "batches": [
+    {
+      "batch": "legacy_initial",
+      "version": "2.2.0",
+      "wins": [
+        2.1,
+        1.8,
+        1.9,
+        1.9,
+        1.7,
+        1.9,
+        1.6,
+        2,
+        2,
+        2,
+        2.2,
+        2
+      ],
+      "losses": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "batch": "legacy_supplement",
+      "version": "2.2.0",
+      "wins": [
+        2.2,
+        2.1,
+        1.9,
+        1.6,
+        1.7,
+        2.1,
+        2.2,
+        2,
+        2,
+        2.2,
+        2.2,
+        1.9,
+        2
+      ],
+      "losses": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "fast_initial",
+      "version": "3.1.0",
+      "wins": [
+        0.3,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.3
+      ],
+      "losses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "batch": "fast_supplement",
+      "version": "3.1.0",
+      "wins": [
+        0.2,
+        0.2,
+        0.1,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.2,
+        0.2,
+        0.1,
+        0.2
+      ],
+      "losses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

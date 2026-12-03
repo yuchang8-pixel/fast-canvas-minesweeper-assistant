@@ -1,0 +1,28 @@
+{
+  "script_version": "3.1.0",
+  "source_sha256": "5a1f6e11efa10ea47dab0accc649c02dac803f9918eb8138ab20d4dc3737423a",
+  "website": "https://www.minesweeper.cn/",
+  "fast_mode": true,
+  "target_seconds": 0,
+  "probability_guessing": true,
+  "auto_flag": false,
+  "native_automatic_flagging": false,
+  "settings_evidence": "Original 40-row dataset contains 20 expert and 20 large-board attempts. Key settings are author-reported; it is not a full contemporaneous settings log.",
+  "timing": "Website displayed time, manually reported. Display values are not independent high-resolution wall-clock measurements.",
+  "sample_selection": "User reported 20 trials per condition; complete chronological order and recording for those trials were not supplied.",
+  "demo_separate_from_trials": true,
+  "demo_outcomes": [
+    "win",
+    "loss",
+    "win",
+    "win"
+  ],
+  "demo_outcomes_source": "Video sampled and end states visually inspected; not added to the reported trials.",
+  "demo_original_sha256": "476457163cdc755f12b7f87425d5154bf90ffc203512645fc568b52b98b59e38",
+  "demo_preparation": "Same-speed continuous crop, audio removed, no time cuts.",
+  "license": "MIT",
+  "license_note": "Not selected in the original draft; approved by project owner on 2026-12-03. No third-party comparison scripts included.",
+  "live_hints_during_reported_trials": null,
+  "live_hints_note": "Unconfirmed; the expert recording shows enabled, but the author cannot establish the settings of all reported trials.",
+  "public_leaderboard_upload": "Author reports results were not uploaded; no historical network capture to establish request emission or acceptance."
+}

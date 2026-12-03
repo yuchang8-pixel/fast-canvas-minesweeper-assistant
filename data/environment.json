@@ -1,0 +1,12 @@
+{
+  "review_date": "2026-12-03",
+  "cpu": "Intel Core Ultra 9 275HX",
+  "cores": 24,
+  "logical_processors": 24,
+  "ram_bytes": 33777467392,
+  "ram_gib": 31.46,
+  "edge_version_currently_installed": "158.0.4370.45",
+  "historical_browser_build_verified": false,
+  "same_computer_for_versions": "confirmed by user",
+  "live_hints_during_reported_trials": "unconfirmed"
+}

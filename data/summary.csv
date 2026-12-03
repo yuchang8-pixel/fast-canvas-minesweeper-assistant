@@ -1,0 +1,3 @@
+condition,columns,rows,mines,attempts,wins,losses,win_rate,mean_success_seconds,median_success_seconds,fastest_success_seconds,slowest_success_seconds
+expert,30,16,99,20,11,9,0.55,0.2181818181818182,0.2,0.2,0.3
+large,99,99,1960,20,10,10,0.5,7.3,7.2,4.4,10.5

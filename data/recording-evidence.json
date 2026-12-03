@@ -1,0 +1,71 @@
+{
+  "review_method": "Metadata inspection and sampled frame review; not every-frame or all-trial verification",
+  "recordings": [
+    {
+      "name": "2.2.0 99雷.mp4",
+      "bytes": 9755666,
+      "fps": 30.0,
+      "frames": 704,
+      "width": 2556,
+      "height": 1442,
+      "duration_seconds": 23.466666666666665,
+      "sha256": "a64265e2e65b62ef17a60a0a77f2b3c0881bc79efbd26b4c3e57fe827c22c096"
+    },
+    {
+      "name": "3.1.0 99_99.mp4",
+      "bytes": 40555543,
+      "fps": 30.0,
+      "frames": 1194,
+      "width": 2552,
+      "height": 1440,
+      "duration_seconds": 39.8,
+      "sha256": "476457163cdc755f12b7f87425d5154bf90ffc203512645fc568b52b98b59e38"
+    },
+    {
+      "name": "3.1.0 99雷.mp4",
+      "bytes": 6297537,
+      "fps": 30.0,
+      "frames": 440,
+      "width": 2556,
+      "height": 1442,
+      "duration_seconds": 14.666666666666666,
+      "sha256": "1164b42f3525d9c49da5352a62a6c323f753e2748a1bca23f5fdbac0711e9edd"
+    }
+  ],
+  "large_demo_duplicate_of_previous_original": true,
+  "video_trials_added_to_reported_counts": false,
+  "exports": [
+    {
+      "name": "demo-expert-2.2.0.mp4",
+      "frames": 704,
+      "fps": 30.0,
+      "width": 2000,
+      "height": 840,
+      "crop": {
+        "x": 400,
+        "y": 70,
+        "width": 2000,
+        "height": 840
+      },
+      "audio": "removed",
+      "timeline": "no cuts or speed changes; original frame count retained",
+      "sha256": "5a2ed45a73c707a157e2ab36ec76b7441752ff07cd6ea19020a57bd13dcd468e"
+    },
+    {
+      "name": "demo-expert-3.1.0.mp4",
+      "frames": 440,
+      "fps": 30.0,
+      "width": 2000,
+      "height": 840,
+      "crop": {
+        "x": 400,
+        "y": 70,
+        "width": 2000,
+        "height": 840
+      },
+      "audio": "removed",
+      "timeline": "no cuts or speed changes; original frame count retained",
+      "sha256": "e49f0973aee80ffc2f84383ec591d934af3de7813421ca09d41eca3a71ab91d5"
+    }
+  ]
+}

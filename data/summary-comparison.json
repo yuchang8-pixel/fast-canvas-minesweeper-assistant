@@ -1,0 +1,28 @@
+{
+  "2.2.0": {
+    "attempts": 40,
+    "wins": 25,
+    "losses": 15,
+    "win_rate": 0.625,
+    "mean_success_display_seconds": 1.968,
+    "median_success_display_seconds": 2,
+    "min_success_display_seconds": 1.6,
+    "max_success_display_seconds": 2.2
+  },
+  "3.1.0": {
+    "attempts": 40,
+    "wins": 25,
+    "losses": 15,
+    "win_rate": 0.625,
+    "mean_success_display_seconds": 0.196,
+    "median_success_display_seconds": 0.2,
+    "min_success_display_seconds": 0.1,
+    "max_success_display_seconds": 0.3
+  },
+  "descriptive_comparison": {
+    "old_mean_divided_by_new_mean": 10.040816326530612,
+    "relative_reduction_in_mean_display_time": 0.9004065040650406,
+    "paired_boards": false,
+    "note": "Rounded website readings; observational version comparison, not isolated algorithm speedup."
+  }
+}
