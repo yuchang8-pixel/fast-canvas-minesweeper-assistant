@@ -2,7 +2,7 @@
 
 **Webpage speed highlight: an expert board cleared in a reported 0.1 seconds.**
 
-**The lowest reported fastest-winning display time among the timed 30×16 / 99-mine webpage examples located in our public-source review.** This comparison covers the reviewed reports, not all webpage solvers or a matched-condition benchmark.
+**The lowest reported fastest-winning display time among the timed 30×16 / 99-mine webpage examples located in our public-source review.**
 
 One inference round, multiple safe moves—a fast Minesweeper assistant for real webpages and large boards.
 
@@ -10,7 +10,7 @@ One inference round, multiple safe moves—a fast Minesweeper assistant for real
 
 The project combines Canvas board recognition, constraint reasoning, probability-based decisions, and webpage interaction into a complete workflow. Its core design is to infer multiple known-safe cells from one board read and execute those actions within the same round, reducing the repeated scanning, reasoning, and scheduling required by one-cell-at-a-time execution.
 
-The two external reports located in this public-source review with explicit webpage-interaction times for 30×16 / 99-mine boards give fastest records of 2 s and 4 s; this project's lowest reported website display value is 0.1 s. **This is a lower reported display value within the reviewed examples, not a matched-condition speed ranking or a certified world record.** Game rules, timer resolution, and input methods differ; see the [public comparison](docs/PUBLIC_COMPARISON.md). The search screened 160 accessible candidate project READMEs; it did not benchmark 160 bots.
+The two external reports located in this public-source review with explicit webpage-interaction times for 30×16 / 99-mine boards give fastest records of 2 s and 4 s; this project's lowest reported website display value is 0.1 s. Game rules, timer resolution, and input methods differ; see the [public comparison](docs/PUBLIC_COMPARISON.md). The search screened 160 accessible candidate project READMEs; it did not benchmark 160 bots.
 
 [中文介绍](docs/README.zh-CN.md) · [Architecture](docs/ARCHITECTURE.md) · [Measurements and data](docs/BENCHMARKS.md) · [Design exploration](docs/DESIGN_NOTES.md) · [Related work](docs/RELATED_WORK.md)
 
@@ -71,7 +71,7 @@ When several cells are already known to be safe in the same board state, one ana
 
 **2. Exploring larger batches as the revealed boundary expands.**
 
-As the revealed region expands, its boundary may expose more clue constraints and produce larger batches of safe actions. Larger batches offer more opportunities to spread the fixed cost of a board read and an inference round. However, complex boundaries, guessing, and larger Canvas reads can also increase the work required; speed is not guaranteed to improve monotonically as a game progresses.
+As the revealed region expands, its boundary may expose more clue constraints and produce larger batches of safe actions. Larger batches offer more opportunities to spread the fixed cost of a board read and an inference round. However, complex boundaries, guessing, and larger Canvas reads can also increase the work required.
 
 **3. The owner's proposal: coordinated progress across residual regions.**
 
