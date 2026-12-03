@@ -1,6 +1,10 @@
 # Fast Canvas Minesweeper Assistant
 
-**One inference round, multiple safe moves—a fast Minesweeper assistant for real webpages and large boards.**
+**Webpage speed highlight: an expert board cleared in a reported 0.1 seconds.**
+
+**The lowest reported fastest-winning display time among the timed 30×16 / 99-mine webpage examples located in our public-source review.** This comparison covers the reviewed reports, not all webpage solvers or a matched-condition benchmark.
+
+One inference round, multiple safe moves—a fast Minesweeper assistant for real webpages and large boards.
 
 **Fastest reported successful expert-board display time: 0.1 s; median: 0.2 s. Median successful time on 99×99 boards: 7.2 s.**
 
