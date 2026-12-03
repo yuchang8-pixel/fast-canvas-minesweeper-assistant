@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'">
+  <title>Canvas Minesweeper Assistant — local demo</title>
+  <style>
+    :root { color-scheme:light; font-family:system-ui,sans-serif; color:#182a3b; background:#f4f7fa; }
+    body { max-width:1100px; margin:40px auto; padding:0 24px 48px; }
+    h1 { font-size:32px; margin:8px 0; letter-spacing:-1px; }
+    .eyebrow { color:#356b99; font-size:12px; font-weight:750; letter-spacing:2px; }
+    p { line-height:1.65; max-width:880px; }
+    .panel { background:white; border:1px solid #dbe4ec; border-radius:12px; padding:18px; margin:20px 0; }
+    .controls { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+    label { display:grid; gap:5px; font-size:13px; }
+    input,select,button { font:inherit; border:1px solid #bccbd8; border-radius:5px; padding:7px 9px; background:white; color:inherit; }
+    input[type=number] { width:70px; } #seed { width:140px; }
+    button { cursor:pointer; font-weight:600; } #new { background:#215d8b; border-color:#215d8b; color:white; }
+    .scroll { overflow:auto; max-height:60vh; padding:4px; } table { margin:12px auto; border-collapse:collapse; }
+    #solver-controls label { display:inline-flex; align-items:center; gap:4px; }
+    canvas { display:block; } #paf { border:2px solid #8495a3; }
+    #face { width:25px; height:25px; vertical-align:middle; } .statusbar { text-align:center; font-variant-numeric:tabular-nums; }
+    #result { font-weight:650; } .muted { color:#54687a; font-size:13px; } code { font-family:ui-monospace,monospace; }
+    a { color:#215d8b; } #error { color:#a31f35; }
+  </style>
+  <script src="/demo/engine.js" defer></script>
+</head>
+<body>
+  <div class="eyebrow">LOCAL PLAYGROUND · ORIGINAL SOLVER 3.1.0</div>
+  <h1>Canvas Minesweeper Assistant</h1>
+  <p>Try the original userscript against a seeded, fixed-layout game. Assets are generated locally;
+    no scores leave this page. This demo is a separate implementation, so its results must be reported
+    separately from the original minesweeper.cn measurements.</p>
+  <div class="panel controls">
+    <label>Preset<select id="preset"><option value="expert">Expert</option><option value="beginner">Beginner</option><option value="intermediate">Intermediate</option><option value="large">Large</option></select></label>
+    <label>Width<input id="width" type="number" min="3" max="99" value="30"></label>
+    <label>Height<input id="height" type="number" min="3" max="99" value="16"></label>
+    <label>Mines<input id="mines" type="number" min="1" value="99"></label>
+    <label>Seed<input id="seed" value="demo-001" maxlength="100"></label>
+    <button id="new" disabled>New board</button><button id="export" disabled>Export run log</button>
+  </div>
+  <div class="panel">
+    <div class="statusbar"><img id="face" alt="Game state"> <span id="result">Loading the original userscript…</span></div>
+    <div class="scroll" id="board-viewport"><table><tr><td><canvas id="paf" width="0" height="0" aria-label="Minesweeper board"></canvas></td></tr></table></div>
+    <p class="muted">The original script adds Chinese controls above: “开始自动扫雷” starts autoplay;
+      “极速模式” enables fast mode; “概率猜测” allows guesses. Set the target to 0 for fastest play.
+      Manual input stops autoplay. Disable “自动插旗” to reproduce the original reported setting.</p>
+    <div id="error" role="alert"></div>
+  </div>
+  <p class="muted">Rules: 8 neighbors; the first click and its neighbors contain no mines; after the first click the
+    layout never changes. Timer: <code>performance.now()</code> from the first reveal handler, including board
+    generation, to win/loss. Reload to load edited script files. <a href="../README.md">Project README</a></p>
+</body>
+</html>
